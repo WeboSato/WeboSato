@@ -4,6 +4,8 @@
 
 <h1 align="center">Privacy first. The community decides together.</h1>
 
+<p align="center"><b>Our goal: a safer and more private future.</b></p>
+
 <h3 align="center">SocialFi</h3>
 
 <p align="center">
@@ -15,9 +17,9 @@
 Web3Fusion is built in the Starknet ecosystem, on zero-knowledge proofs.
 
 - **Zero-knowledge identity.** Circom circuits and Groth16 proofs. The proof is made on the member's device, and the server checks the proof, never the secret.
-- **Proof of humanity.** zkPass and ZKPassport integrations: one real person, one account, and no ID document ever reaches us.
+- **Proof of humanity.** zkPass and ZKPassport integrations: each proof is tied to a single account, and no ID document ever reaches us.
 - **Starknet smart contracts.** Written in Cairo, tested with Starknet Foundry and deployed on the Sepolia test network. Mainnet comes later.
-- **Private claims.** A Noir circuit and a Merkle tree, to prove a right without revealing who holds it. The server checks the proof. In testing.
+- **Private claims.** A Noir circuit and a Merkle tree, to prove a right without publicly revealing who holds it. The server checks the proof. In testing.
 - **Post-quantum research.** ML-DSA and SLH-DSA signature checks written in Cairo. Research stage: not audited, not live.
 - **The platform.** Next.js, TypeScript and PostgreSQL, in 15 languages, with more than 1,800 test files.
 

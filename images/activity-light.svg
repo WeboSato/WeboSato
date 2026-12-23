@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270" role="img" aria-label="Activity by month" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Activity by month</title>
+<text x="0" y="18" font-size="16" font-weight="600" fill="#1f2328">Activity by month</text>
+<text x="0" y="38" font-size="13" fill="#59636e">10,416 contributions in twelve months</text>
+<line x1="40" x2="400" y1="240" y2="240" stroke="#d1d9e0"/>
+<text x="34" y="244" font-size="12" text-anchor="end" fill="#59636e">0</text>
+<line x1="40" x2="400" y1="183.33" y2="183.33" stroke="#d1d9e0"/>
+<text x="34" y="187.33" font-size="12" text-anchor="end" fill="#59636e">1,000</text>
+<line x1="40" x2="400" y1="126.67" y2="126.67" stroke="#d1d9e0"/>
+<text x="34" y="130.67" font-size="12" text-anchor="end" fill="#59636e">2,000</text>
+<line x1="40" x2="400" y1="70" y2="70" stroke="#d1d9e0"/>
+<text x="34" y="74" font-size="12" text-anchor="end" fill="#59636e">3,000</text>
+<path d="M46 240v0q0 -1.36 1.36 -1.36h15.28q1.36 0 1.36 1.36v0z" fill="#257de0"/>
+<text x="55" y="258" font-size="12" text-anchor="middle" fill="#59636e">Jan</text>
+<path d="M76 240v0q0 -1 1 -1h16q1 0 1 1v0z" fill="#257de0"/>
+<text x="85" y="258" font-size="12" text-anchor="middle" fill="#59636e">Feb</text>
+<path d="M106 240v0q0 -1 1 -1h16q1 0 1 1v0z" fill="#257de0"/>
+<text x="115" y="258" font-size="12" text-anchor="middle" fill="#59636e">Mar</text>
+<path d="M136 240v0q0 -1 1 -1h16q1 0 1 1v0z" fill="#257de0"/>
+<text x="145" y="258" font-size="12" text-anchor="middle" fill="#59636e">Apr</text>
+<path d="M166 240v0q0 -2.1 2.1 -2.1h13.81q2.1 0 2.1 2.1v0z" fill="#257de0"/>
+<text x="175" y="258" font-size="12" text-anchor="middle" fill="#59636e">May</text>
+<path d="M196 240v-11.53q0 -4 4 -4h10q4 0 4 4v11.53z" fill="#257de0"/>
+<text x="205" y="258" font-size="12" text-anchor="middle" fill="#59636e">Jun</text>
+<path d="M226 240v-34.99q0 -4 4 -4h10q4 0 4 4v34.99z" fill="#257de0"/>
+<text x="235" y="258" font-size="12" text-anchor="middle" fill="#59636e">Jul</text>
+<path d="M256 240v-41.45q0 -4 4 -4h10q4 0 4 4v41.45z" fill="#257de0"/>
+<text x="265" y="258" font-size="12" text-anchor="middle" fill="#59636e">Aug</text>
+<path d="M286 240v-95.51q0 -4 4 -4h10q4 0 4 4v95.51z" fill="#257de0"/>
+<text x="295" y="258" font-size="12" text-anchor="middle" fill="#59636e">Sep</text>
+<path d="M316 240v-147.92q0 -4 4 -4h10q4 0 4 4v147.92z" fill="#257de0"/>
+<text x="325" y="82.08" font-size="13" font-weight="600" text-anchor="middle" fill="#1f2328">2,681</text>
+<text x="325" y="258" font-size="12" text-anchor="middle" fill="#59636e">Oct</text>
+<path d="M346 240v-117.04q0 -4 4 -4h10q4 0 4 4v117.04z" fill="#257de0"/>
+<text x="355" y="258" font-size="12" text-anchor="middle" fill="#59636e">Nov</text>
+<path d="M376 240v-108.43q0 -4 4 -4h10q4 0 4 4v108.43z" fill="#257de0"/>
+<text x="385" y="258" font-size="12" text-anchor="middle" fill="#59636e">Dec</text>
+</svg>

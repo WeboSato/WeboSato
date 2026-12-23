@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270" role="img" aria-label="Languages" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>Languages</title>
+<text x="0" y="18" font-size="16" font-weight="600" fill="#f0f6fc">Languages</text>
+<text x="0" y="38" font-size="13" fill="#9198a1">Web3Fusion code by size, without third-party code</text>
+<text x="0" y="70" font-size="13" fill="#f0f6fc">JavaScript</text>
+<path d="M86 58h254q4 0 4 4v6q0 4 -4 4h-254z" fill="#338ced"/>
+<text x="352" y="70" font-size="13" fill="#f0f6fc">68.6%</text>
+<text x="0" y="99" font-size="13" fill="#f0f6fc">TypeScript</text>
+<path d="M86 87h44.52q4 0 4 4v6q0 4 -4 4h-44.52z" fill="#338ced"/>
+<text x="142.52" y="99" font-size="13" fill="#f0f6fc">12.9%</text>
+<text x="0" y="128" font-size="13" fill="#f0f6fc">PLpgSQL</text>
+<path d="M86 116h40.38q4 0 4 4v6q0 4 -4 4h-40.38z" fill="#338ced"/>
+<text x="138.38" y="128" font-size="13" fill="#f0f6fc">11.8%</text>
+<text x="0" y="157" font-size="13" fill="#f0f6fc">Shell</text>
+<path d="M86 145h4.65q4 0 4 4v6q0 4 -4 4h-4.65z" fill="#338ced"/>
+<text x="102.65" y="157" font-size="13" fill="#f0f6fc">2.3%</text>
+<text x="0" y="186" font-size="13" fill="#f0f6fc">Cairo</text>
+<path d="M86 174h3.52q4 0 4 4v6q0 4 -4 4h-3.52z" fill="#338ced"/>
+<text x="101.52" y="186" font-size="13" fill="#f0f6fc">2.0%</text>
+<text x="0" y="215" font-size="13" fill="#f0f6fc">Python</text>
+<path d="M86 203h1.64q4 0 4 4v6q0 4 -4 4h-1.64z" fill="#338ced"/>
+<text x="99.64" y="215" font-size="13" fill="#f0f6fc">1.5%</text>
+<text x="0" y="244" font-size="13" fill="#f0f6fc">Other</text>
+<path d="M86 232h0q3.38 0 3.38 3.38v7.23q0 3.38 -3.38 3.38h0z" fill="#338ced"/>
+<text x="97.38" y="244" font-size="13" fill="#f0f6fc">0.9%</text>
+</svg>

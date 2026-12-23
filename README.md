@@ -10,6 +10,17 @@
   <a href="https://web3fusion.io"><b>Web3Fusion</b></a> is a SocialFi network where real humans decide together, proven human without ever saying who they are. No algorithm picks for you: the community does.
 </p>
 
+## What I build
+
+Web3Fusion is built in the Starknet ecosystem, on zero-knowledge proofs.
+
+- **Zero-knowledge identity.** Circom circuits and Groth16 proofs. The proof is made on the member's device, and the server checks the proof, never the secret.
+- **Proof of humanity.** zkPass and ZKPassport integrations: one real person, one account, and no ID document ever reaches us.
+- **Starknet smart contracts.** Written in Cairo, tested with Starknet Foundry and deployed on the Sepolia test network. Mainnet comes later.
+- **Private settlement.** Noir circuits and Merkle trees, to settle on-chain without showing who is behind it. In testing.
+- **Post-quantum research.** ML-DSA and SLH-DSA signature checks written in Cairo. Research stage: not audited, not live.
+- **The platform.** Next.js, TypeScript and PostgreSQL, in 15 languages, with more than 1,800 test files.
+
 <p align="center"><sub>The code stays private. The activity below is real, shown as totals only.</sub></p>
 
 <p align="center">

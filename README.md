@@ -12,7 +12,7 @@
   <a href="https://web3fusion.io"><b>Web3Fusion</b></a> is a SocialFi network where real humans decide together, proven human without ever saying who they are. No algorithm picks for you: the community does.
 </p>
 
-## What I build
+## What we built
 
 Web3Fusion is built in the Starknet ecosystem, on zero-knowledge proofs.
 
